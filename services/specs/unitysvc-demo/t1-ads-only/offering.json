@@ -1,0 +1,13 @@
+{
+  "description": "A demo listing for a service that runs entirely on the seller's own site.\n\nUnitySVC only lists it: there is no gateway, no key and no billing here. The listing's links send the customer to the seller's site, where they sign up, use the service and pay.\n\nTo use it, follow the homepage link, or read the documentation link for how a listing like this is written. Copy this folder to publish your own service the same way.",
+  "details": {
+    "links": {
+      "Documentation": "https://unitysvc.com/docs",
+      "homepage": "https://unitysvc.com"
+    }
+  },
+  "name": "t1-ads-only",
+  "status": "ready",
+  "summary": "T1 example: a listing that sends customers to the seller's own site.",
+  "time_created": "2026-12-19T00:00:00Z"
+}

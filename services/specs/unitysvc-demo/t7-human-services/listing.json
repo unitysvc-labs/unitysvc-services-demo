@@ -1,0 +1,23 @@
+{
+  "display_name": "Demo Human Services (T7)",
+  "documents": {
+    "Connectivity test": {
+      "category": "connectivity_test",
+      "file_path": "connectivity.py",
+      "mime_type": "python"
+    }
+  },
+  "list_price": {
+    "description": "per hour",
+    "price": "90.00",
+    "type": "step"
+  },
+  "name": "unitysvc-demo/t7-human-services",
+  "service_options": {
+    "enrollment": {
+      "limit_per_customer": 1
+    }
+  },
+  "status": "ready",
+  "time_created": "2026-12-19T00:00:00Z"
+}
