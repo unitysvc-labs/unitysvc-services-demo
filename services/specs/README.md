@@ -26,6 +26,8 @@ points for your own services.
 | `smtp`             | SMTP    | no         | none                               | SMTP gateway + username routing                   |
 | `smtp-byoe`        | SMTP    | no         | customer (host/port/user/pass)     | BYOE for SMTP                                     |
 | `smtp-byoe-params` | SMTP    | yes        | customer, names via params         | parameterized SMTP                                |
+| `t1-ads-only`      | none    | no         | none                               | T1: listing only, customers use and pay on your site |
+| `t7-human-services`| none    | yes        | none                               | T7: hourly work in a private room, billed here (trusted sellers) |
 
 ## Service descriptions
 

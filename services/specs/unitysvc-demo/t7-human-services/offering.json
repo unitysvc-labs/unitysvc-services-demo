@@ -1,0 +1,36 @@
+{
+  "description": "A demo of a service a person delivers, billed by the hour.\n\nThe customer and the seller work together in a private room on UnitySVC, and the seller charges each delivered hour through UnitySVC billing, which pays out 80% to the seller.\n\nTo use it, enroll and approve the two requests: the room, where you talk and exchange files, and the charge permission. Copy this folder to publish your own.",
+  "name": "t7-human-services",
+  "payout_price": {
+    "percentage": "80",
+    "type": "revenue_share"
+  },
+  "status": "ready",
+  "summary": "T7 example: hourly consulting in a private room.",
+  "time_created": "2026-12-19T00:00:00Z",
+  "upstream_access_config": {
+    "default": {
+      "customer_access_requests": [
+        {
+          "justification": "Charges for each hour delivered.",
+          "object": "service:bill",
+          "permissions": [
+            "charge"
+          ],
+          "required": true
+        },
+        {
+          "justification": "A private room where we work with you.",
+          "object": "resource:room",
+          "options": "kind=support",
+          "permissions": [
+            "join",
+            "read",
+            "post"
+          ],
+          "required": true
+        }
+      ]
+    }
+  }
+}
