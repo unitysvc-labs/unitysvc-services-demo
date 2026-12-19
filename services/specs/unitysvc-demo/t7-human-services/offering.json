@@ -1,4 +1,7 @@
 {
+  "capabilities": [
+    "hourly-consulting | Enroll and describe your question in a private room; the work is billed per hour delivered. A demo: no consultant is on call."
+  ],
   "description": "A demo of a service a person delivers, billed by the hour.\n\nThe customer and the seller work together in a private room on UnitySVC, and the seller charges each delivered hour through UnitySVC billing, which pays out 80% to the seller.\n\nTo use it, enroll and approve the two requests: the room, where you talk and exchange files, and the charge permission. Copy this folder to publish your own.",
   "name": "t7-human-services",
   "payout_price": {

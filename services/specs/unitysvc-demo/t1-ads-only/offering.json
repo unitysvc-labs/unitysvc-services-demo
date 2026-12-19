@@ -1,4 +1,7 @@
 {
+  "capabilities": [
+    "external-listing | Shows a service in the UnitySVC catalog with links to the seller's own site. Customers sign up, use and pay there. No gateway, key or billing on UnitySVC."
+  ],
   "description": "A demo listing for a service that runs entirely on the seller's own site.\n\nUnitySVC only lists it: there is no gateway, no key and no billing here. The listing's links send the customer to the seller's site, where they sign up, use the service and pay.\n\nTo use it, follow the homepage link, or read the documentation link for how a listing like this is written. Copy this folder to publish your own service the same way.",
   "details": {
     "links": {
