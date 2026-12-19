@@ -1,4 +1,9 @@
 {
+  "audience": [
+    "Sellers learning how to publish on UnitySVC",
+    "Demo only: no consultant is on call",
+    "Customers enrolling are asked to approve hourly charges of $90"
+  ],
   "display_name": "Demo Human Services (T7)",
   "documents": {
     "Connectivity test": {

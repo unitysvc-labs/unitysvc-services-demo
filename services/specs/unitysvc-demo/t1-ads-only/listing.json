@@ -1,4 +1,9 @@
 {
+  "audience": [
+    "Sellers learning how to publish on UnitySVC",
+    "Demo only: there is nothing to buy",
+    "Anyone who wants to see a listing that links out; no account needed"
+  ],
   "display_name": "Demo Ads-only Listing (T1)",
   "name": "unitysvc-demo/t1-ads-only",
   "status": "ready",
