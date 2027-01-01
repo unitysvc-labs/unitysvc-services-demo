@@ -18,6 +18,6 @@
       "limit_per_customer": 1
     }
   },
-  "status": "ready",
+  "status": "deprecated",
   "time_created": "2026-12-19T00:00:00Z"
 }

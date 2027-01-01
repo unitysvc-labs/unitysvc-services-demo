@@ -7,6 +7,9 @@
   "service_type": "notification",
   "status": "ready",
   "summary": "Minimal managed notification relay.",
+  "tags": [
+    "feature:demo"
+  ],
   "time_created": "2026-05-03T00:00:00Z",
   "upstream_access_config": {
     "mock_notify": {
