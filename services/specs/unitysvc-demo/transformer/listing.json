@@ -22,7 +22,7 @@
   },
   "name": "unitysvc-demo/transformer",
   "service_options": {
-    "default_visibility": "private"
+    "default_visibility": "public"
   },
   "status": "ready",
   "time_created": "2026-05-29T00:00:00Z",

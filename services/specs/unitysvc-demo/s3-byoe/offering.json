@@ -12,6 +12,9 @@
   "service_type": "content",
   "status": "ready",
   "summary": "BYOE S3 relay.",
+  "tags": [
+    "feature:demo"
+  ],
   "time_created": "2026-04-18T00:00:00Z",
   "upstream_access_config": {
     "s3_upstream": {
