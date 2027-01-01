@@ -9,8 +9,5 @@
   "name": "t1-ads-only",
   "status": "ready",
   "summary": "T1 example: a listing that sends customers to the seller's own site.",
-  "tags": [
-    "feature:demo"
-  ],
   "time_created": "2026-12-19T00:00:00Z"
 }

@@ -7,9 +7,6 @@
   },
   "status": "ready",
   "summary": "T7 example: hourly consulting in a private room.",
-  "tags": [
-    "feature:demo"
-  ],
   "time_created": "2026-12-19T00:00:00Z",
   "upstream_access_config": {
     "default": {
